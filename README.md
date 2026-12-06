@@ -2,7 +2,7 @@
 
 ### 🚀 Real-Time Computer Vision & Deep Learning with Python
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white)](https://opencv.org/)
 [![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-red?logo=keras&logoColor=white)](https://keras.io/)
 [![MobileNetV2](https://img.shields.io/badge/Model-MobileNetV2-orange)](https://keras.io/api/applications/mobilenet/)
